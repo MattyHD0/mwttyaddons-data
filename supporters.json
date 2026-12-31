@@ -1,4 +1,6 @@
 {
 	"version": 1,
-	"supporters": []
+	"supporters": [
+		{ "uuid": "18ec70b8-0f52-4caa-94ac-589ef8920ad5", "discord": "" }
+	]
 }
