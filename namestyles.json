@@ -1,4 +1,6 @@
 {
 	"version": 1,
-	"players": []
+	"players": [
+		{ "uuid": "18ec70b8-0f52-4caa-94ac-589ef8920ad5", "name": "mwtty", "display": "catgirlmwtty", "style": { "effects": [{ "type": "rainbow", "direction": "left", "speed": 1.0 }, { "type": "glitch", "every": 2.0, "duration": 0.35, "letters": 2 }] } }
+	]
 }
